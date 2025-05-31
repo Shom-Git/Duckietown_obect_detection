@@ -1,13 +1,13 @@
 <?xml version="1.0"?>
 <package format="2">
-  <name>duckietown_yolov5</name>
+  <name>dvision</name>
   <version>0.0.0</version>
-  <description>The duckietown_yolov5 package</description>
+  <description>The duckietown_object_detection package</description>
 
   <!-- One maintainer tag required, multiple allowed, one person per tag -->
   <!-- Example:  -->
   <!-- <maintainer email="jane.doe@example.com">Jane Doe</maintainer> -->
-  <maintainer email="dongwooklee@todo.todo">dongwooklee</maintainer>
+  <maintainer email="miraslanseidov@gmail.com">seidov</maintainer>
 
 
   <!-- One license tag required, multiple allowed, one license per tag -->
@@ -25,7 +25,7 @@
   <!-- Author tags are optional, multiple are allowed, one per tag -->
   <!-- Authors do not have to be maintainers, but could be -->
   <!-- Example: -->
-  <!-- <author email="jane.doe@example.com">Jane Doe</author> -->
+  <!-- <author email="miraslanseidov@gmail.com">Mir-Aslan Seidov</author> -->
 
 
   <!-- The *depend tags are used to specify dependencies -->

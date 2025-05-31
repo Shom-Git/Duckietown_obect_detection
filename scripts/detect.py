@@ -7,12 +7,12 @@ import torch
 import torch.backends.cudnn as cudnn
 from numpy import random
 
-from models.experimental import attempt_load
-from utils.datasets import LoadStreams, LoadImages
-from utils.general import check_img_size, check_requirements, check_imshow, non_max_suppression, apply_classifier, \
-    scale_coords, xyxy2xywh, strip_optimizer, set_logging, increment_path
-from utils.plots import plot_one_box
-from utils.torch_utils import select_device, load_classifier, time_synchronized
+from experimental import attempt_load
+from datasets import LoadStreams, LoadImages
+from general import check_img_size, check_imshow, non_max_suppression, apply_classifier, \
+    scale_coords, xyxy2xywh, set_logging, increment_path
+from plots import plot_one_box
+from torch_utils import select_device, load_classifier, time_synchronized
 
 
 def detect(opt, save_img=False):
@@ -121,27 +121,3 @@ def detect(opt, save_img=False):
                 cv2.waitKey(1)  # 1 millisecond
         
             return im0
-
-#             # Save results (image with detections)
-#             if save_img:
-#                 if dataset.mode == 'image':
-#                     cv2.imwrite(save_path, im0)
-#                 else:  # 'video'
-#                     if vid_path != save_path:  # new video
-#                         vid_path = save_path
-#                         if isinstance(vid_writer, cv2.VideoWriter):
-#                             vid_writer.release()  # release previous video writer
-
-#                         fourcc = 'mp4v'  # output video codec
-#                         fps = vid_cap.get(cv2.CAP_PROP_FPS)
-#                         w = int(vid_cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-#                         h = int(vid_cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-#                         vid_writer = cv2.VideoWriter(save_path, cv2.VideoWriter_fourcc(*fourcc), fps, (w, h))
-#                     vid_writer.write(im0)
-
-#     if save_txt or save_img:
-#         s = f"\n{len(list(save_dir.glob('labels/*.txt')))} labels saved to {save_dir / 'labels'}" if save_txt else ''
-#         print(f"Results saved to {save_dir}{s}")
-
-#     print(f'Done. ({time.time() - t0:.3f}s)')
-#     return f"{save_dir}{s}"
